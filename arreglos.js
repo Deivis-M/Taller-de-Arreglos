@@ -44,7 +44,7 @@ function pintarArregloDerecha (arreglo){
         contenidoTabla += "<tr>"
         contenidoTabla += "<td><button class='btn-mover'>⬅</button></td>"
         contenidoTabla += "<td>"+numeros+"</td>"
-        contenidoTabla += "<td><button class='btn-eliminar'>Eliminar</button></td>"
+        contenidoTabla += "<td><button class='btn-eliminar'onclick='eliminarDerecho("+i+")'>Eliminar</button></td>"
         contenidoTabla += "</tr>"
     }
     contenidoTabla += "</tbody>"
