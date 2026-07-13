@@ -34,3 +34,19 @@ function eliminarIzquierdo (indice){
     edadesIzquierda.splice(indice,1)
     pintarArregloIzquierda(edadesIzquierda)
 }
+
+function pintarArregloDerecha (arreglo){
+    let cmpTabla = document.getElementById("tablaDerecha");
+    let numeros 
+    let contenidoTabla = "<tbody>";
+    for (let i = 0 ; i<arreglo.length;i++){
+        numeros= arreglo[i]
+        contenidoTabla += "<tr>"
+        contenidoTabla += "<td><button class='btn-mover'>⬅</button></td>"
+        contenidoTabla += "<td>"+numeros+"</td>"
+        contenidoTabla += "<td><button class='btn-eliminar'>Eliminar</button></td>"
+        contenidoTabla += "</tr>"
+    }
+    contenidoTabla += "</tbody>"
+    cmpTabla.innerHTML = contenidoTabla;
+}
