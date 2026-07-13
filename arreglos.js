@@ -22,10 +22,15 @@ pintarArregloIzquierda = function (arreglo){
         numeros= arreglo[i]
         contenidoTabla += "<tr>"
         contenidoTabla += "<td>"+numeros+"</td>"
-        contenidoTabla += "<td><button class='btn-eliminar'>Eliminar</button></td>"
+        contenidoTabla += "<td><button class='btn-eliminar'onclick='eliminarIzquierdo("+i+")'>Eliminar</button></td>"
         contenidoTabla += "<td><button class='btn-mover'>➜</button></td>"
         contenidoTabla += "</tr>"
     }
     contenidoTabla += "</tbody>"
     cmpTabla.innerHTML = contenidoTabla;
+}
+
+function eliminarIzquierdo (indice){
+    edadesIzquierda.splice(indice,1)
+    pintarArregloIzquierda(edadesIzquierda)
 }
