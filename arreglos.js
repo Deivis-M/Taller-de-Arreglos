@@ -23,7 +23,7 @@ pintarArregloIzquierda = function (arreglo){
         contenidoTabla += "<tr>"
         contenidoTabla += "<td>"+numeros+"</td>"
         contenidoTabla += "<td><button class='btn-eliminar'onclick='eliminarIzquierdo("+i+")'>Eliminar</button></td>"
-        contenidoTabla += "<td><button class='btn-mover'>➜</button></td>"
+        contenidoTabla += "<td><button class='btn-mover' onclick='moverHaciaDerecha("+i+")'>➜</button></td>"
         contenidoTabla += "</tr>"
     }
     contenidoTabla += "</tbody>"
@@ -54,4 +54,12 @@ function pintarArregloDerecha (arreglo){
 function eliminarDerecho(indice){
     edadesDerecha.splice(indice,1)
     pintarArregloDerecha(edadesDerecha)
+}
+
+function moverHaciaDerecha(indice){
+    let valor = edadesIzquierda[indice]
+    edadesDerecha.push(valor)
+    edadesIzquierda.splice(indice,1)
+    pintarArregloDerecha(edadesDerecha)
+    pintarArregloIzquierda(edadesIzquierda)
 }
