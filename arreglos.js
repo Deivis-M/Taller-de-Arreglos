@@ -10,5 +10,22 @@ function recuperarInt(idComponente) {
 function agregarEdad(){
     let edad=recuperarInt("txtEdad")
     edadesIzquierda.push (edad);
+    pintarArregloIzquierda(edadesIzquierda)
 
+}
+
+pintarArregloIzquierda = function (arreglo){
+    let cmpTabla = document.getElementById("tablaIzquierda");
+    let numeros 
+    let contenidoTabla= "<tbody>";
+    for (let i = 0 ; i<arreglo.length;i++){
+        numeros= arreglo[i]
+        contenidoTabla += "<tr>"
+        contenidoTabla += "<td>"+numeros+"</td>"
+        contenidoTabla += "<td><button class='btn-eliminar'>Eliminar</button></td>"
+        contenidoTabla += "<td><button class='btn-mover'>➜</button></td>"
+        contenidoTabla += "</tr>"
+    }
+    contenidoTabla += "</tbody>"
+    cmpTabla.innerHTML = contenidoTabla;
 }
