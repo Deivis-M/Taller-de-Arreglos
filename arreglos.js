@@ -50,3 +50,8 @@ function pintarArregloDerecha (arreglo){
     contenidoTabla += "</tbody>"
     cmpTabla.innerHTML = contenidoTabla;
 }
+
+function eliminarDerecho(indice){
+    edadesDerecha.splice(indice,1)
+    pintarArregloDerecha(edadesDerecha)
+}
